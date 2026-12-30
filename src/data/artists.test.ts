@@ -19,10 +19,13 @@ describe('roster data', () => {
     expect(new Set(names).size).toBe(names.length);
   });
 
-  it('every artist has a photo, a genre and at least one interview answer', () => {
+  /* Genre comes from the agency, not the artist, and can arrive after the
+     interview: leaving it out is allowed, an empty list or a blank is not. */
+  it('every artist has a photo and at least one interview answer, and no genre is blank', () => {
     for (const a of artists) {
       expect(a.photo, `${a.name}: photo`).toBeTruthy();
-      expect(a.tags?.length ?? 0, `${a.name}: genre`).toBeGreaterThan(0);
+      if (a.tags) expect(a.tags.length, `${a.name}: genre`).toBeGreaterThan(0);
+      for (const tag of a.tags ?? []) expect(tag.trim(), `${a.name}: genre`).not.toBe('');
       const answers = Object.values(a.profile ?? {}).filter((v) => v?.trim());
       expect(answers.length, `${a.name}: interview`).toBeGreaterThan(0);
     }

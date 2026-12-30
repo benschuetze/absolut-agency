@@ -3,6 +3,7 @@ import alFatmalay from '../assets/artists/al-fatmalay.webp';
 import bjornDelTogno from '../assets/artists/bjorn-del-togno.webp';
 import contrast from '../assets/artists/contrast.webp';
 import floVon from '../assets/artists/flo-von.webp';
+import hannesLang from '../assets/artists/hannes-lang.webp';
 import jona from '../assets/artists/jona.webp';
 import leaLindner from '../assets/artists/lea-lindner.webp';
 import vonSchwind from '../assets/artists/vonschwind.webp';
@@ -21,6 +22,9 @@ import tonyMejeh from '../assets/artists/tony-mejeh.webp';
 export const PROFILE_QUESTIONS = {
   since: 'How long have you been DJing?',
   sound: 'How would you describe your sound?',
+  /* Most artists answered this in a few words, which sit under the name as
+     `format`. An answer too long for that line is given here in full instead. */
+  setup: 'Vinyl, digital or both? Live?',
   firstGig: 'Where was your first gig?',
   inspirations: 'Which artists inspire you?',
   longestSet: 'What’s the longest set you’ve played?',
@@ -221,6 +225,36 @@ const roster: Artist[] = [
       body: 'Besides my own productions and DJ gigs, I started zerrro in 2023 with my friends Tim Klein & Max Metzinger. It’s our little independent label and music project, combining our own releases with curated playlists, sample packs, plugins, mastering services, and a new AI-powered browser version. What’s important to us is not just promoting ourselves or established artists, but supporting smaller artists and giving something back to the scene we’re part of. We work with partners like MuseHub, SubmitHub, Groover and PlaylistPush, and are basically trying to build something useful for artists and producers along the way.',
     },
     photo: floVon,
+  },
+  {
+    id: 'hannes-lang',
+    name: 'Hannes Lang',
+    profile: {
+      since:
+        'I started DJing shortly before the pandemic, but my musical journey began long before that. Originally trained as a jazz drummer and percussionist, I gradually found my way into electronic music through production, experimenting with tools like Logic. DJing came naturally from there. For me, creating music has always come before simply playing it.',
+      sound:
+        'Rhythm-driven dance music that balances functionality with a sense of weirdness and subtle unpredictability. I’m constantly exploring new sounds and trying to find that sweet spot between innovation, the unexpected, and what actually works on the dancefloor.',
+      setup:
+        'A mix of everything, really. I mainly play my own productions, usually digitally across four CDJs, but I also enjoy playing vinyl-only sets from time to time. One constant is my Xone:92 or 96, which I use with external effects to manipulate and reshape sounds in real time. It gives me the freedom to approach DJing as something creative and spontaneous, rather than just playing tracks.',
+      firstGig:
+        'My first gig was at a club. Two decks, house music, and Kerri Chandler’s discography on heavy rotation. It was a vibe.',
+      inspirations:
+        'Within electronic music, I’m often more inspired by the curation of certain labels than by individual artists. Labels like NIX, VOAM, Hayes and Key constantly bring fresh perspectives and find new ways to innovate around the good old 909 kick. Beyond electronic music, my influences are quite diverse. I’m a huge Sade fan, and coming from a jazz and percussion background, artists like Chick Corea, Afro-Cuban jazz in general, and fusion sounds like Nujabes have always been a big part of my musical world.',
+      longestSet: 'I honestly can’t remember exactly, but I once played an all-nighter that lasted around 8.5 hours.',
+      bestMoment:
+        'One of the most memorable moments was playing my first set entirely made up of my own productions. No falling back on tracks I knew would work, just trusting my own creations and the musical range I could bring to the table. I had a lot of respect for that moment, but in the end, it showed me that I could fully trust my own sound.',
+      quirk:
+        'I love big knobs on mixers, but the Xone only has these tiny ones. So sometimes I bring my own oversized knob and put it on the filter frequency control. It just makes everything more fun, haha.',
+      greatNight:
+        'Good sound, a slow start, a big ending, and lovely people. For me, it’s all about the connection with the dancefloor. Ideally, I’d have the DJ booth right in the middle of the crowd, surrounded by people rather than elevated above them. I want to be part of the experience, not separated from it.',
+      superpower:
+        'I’d say I’m pretty good at reading a room, but I guess that’s something you naturally develop over time. Other than that, I just try to be a kind human being. No superpowers, just a regular person who really loves music.',
+    },
+    note: {
+      title: 'Good to know',
+      body: 'Check out the latest vinyl release on NIX: See Me After Class (NIXW007).',
+    },
+    photo: hannesLang,
   },
   {
     id: 'jona',

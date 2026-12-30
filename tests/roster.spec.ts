@@ -12,6 +12,7 @@ const ROSTER = [
   'Björn Del Togno',
   'Cøntrast',
   'Flo.Von',
+  'Hannes Lang',
   'Jona',
   'Lea Lindner',
   'SDB',
@@ -187,7 +188,7 @@ test.describe('an artist has an address', () => {
     const hrefs = await page.$$eval('[data-artist-open]', (els) =>
       els.map((a) => a.getAttribute('href'))
     );
-    expect(hrefs).toHaveLength(10);
+    expect(hrefs).toHaveLength(ROSTER.length);
     for (const href of hrefs) expect(href).toMatch(/^\/artists\/[a-z-]+\/$/);
   });
 
@@ -229,7 +230,7 @@ test.describe('an artist has an address', () => {
     await expect(detail).toContainText('Björn Del Togno');
     // His own words, which is the whole point of the page existing.
     await expect(detail).toContainText('Kufa Saarbrücken');
-    await expect(page.locator('[data-artist-card]')).toHaveCount(10);
+    await expect(page.locator('[data-artist-card]')).toHaveCount(ROSTER.length);
   });
 
   test('an id nobody has is the roster, not an error', async ({ page }) => {
@@ -238,7 +239,7 @@ test.describe('an artist has an address', () => {
     await settled(page);
 
     await expect(page.locator('[data-artist-detail]')).toBeHidden();
-    await expect(page.locator('[data-artist-card]')).toHaveCount(10);
+    await expect(page.locator('[data-artist-card]')).toHaveCount(ROSTER.length);
   });
 });
 
