@@ -330,6 +330,10 @@ const roster: Artist[] = [
       quirk: 'I don’t know if it’s a quirk, but I love to sing or lip-sync a lot of the vocals that I’m playing.',
       greatNight: 'Community. Good music. A lot of dancing. A lot of laughter.',
     },
+    note: {
+      title: 'Good to know',
+      body: 'Co-curator of Dôme d’Amour, the queer event series at Silodom.',
+    },
     photo: vonSchwind,
   },
   {
@@ -378,6 +382,10 @@ const roster: Artist[] = [
         'When I don’t mind that I forgot to record the set, because I know for sure how good it was — I can always remember it from my mind, just because it was so good I’m able to remember every single track.',
       superpower:
         'Dancing while mixing like nobody’s watching me, and spreading this energy all over the dance floor so everybody gets affected from that energy 🫶🏿',
+    },
+    note: {
+      title: 'Good to know',
+      body: 'Co-curator of Dôme d’Amour, the queer event series at Silodom.',
     },
     photo: tonyMejeh,
   },
